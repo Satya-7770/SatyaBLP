@@ -1,0 +1,71 @@
+/* Background image */
+body {
+    background-image: url("../Image/s3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+/* Overlay full screen */
+.overlay {
+	
+    background: rgba(0, 0, 0, 0.4); /* halka dark layer readability ke liye */
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    color: gold;
+
+	
+	
+}
+
+/* Heading center top */
+.overlay h1 {
+    font-size: 80px;
+    font-style:italic;
+    text-align: center;
+    padding-top: 60px;
+    margin: 0;
+}
+
+/* Intro text bottom-left */
+.intro-card {
+    position: absolute;
+    bottom: 20px;   /* niche se distance */
+    left: 20px;     /* left se distance */
+    background: none;   /* no box */
+    color: skyblue;
+    max-width: 500px;
+    text-align: left;
+}
+.intro-card h2 {
+    margin-bottom: 10px;
+    color: red; /* heading highlight */
+}
+.intro-card p {
+    margin: 4px 0;
+    font-size: 16px;
+}
+.social-links  {
+    margin-top: 15px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: green;
+    color: black;
+}
+
